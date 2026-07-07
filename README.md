@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0704-binary-search) |
 ## Matrix
 |  |
 | ------- |
@@ -24,4 +25,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
