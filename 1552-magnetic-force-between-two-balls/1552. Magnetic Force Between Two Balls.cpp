@@ -2,6 +2,7 @@ class Solution {
 public:
     int maxDistance(vector<int>& position, int m) {
         sort(position.begin(),position.end());
+        int ans;
         int n = position.size();
         int low=1, high = position[n-1]-position[0];
         while(low<=high){
@@ -18,9 +19,10 @@ public:
               high = mid-1;
             }
             else{
+                ans = mid;
                 low = mid+1;
             }
         }
-        return high;
+        return ans;
     }
 };
