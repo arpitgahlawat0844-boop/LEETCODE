@@ -4,12 +4,21 @@ public:
         int i=0;
         int n = matrix.size();
         int m = matrix[0].size();
-        while(i<n && matrix[i][m-1]<target){
-            i++;
+        int low1 = 0 , high1 = n-1;
+        while(low1 <= high1){
+            int mid1 = (low1 + high1) >> 1;
+            if(matrix[mid1][0]<= target && target<= matrix[mid1][m-1]) {
+               i = mid1;
+               break;
+            }
+            else if (target > matrix[mid1][m-1]){
+                low1 = mid1+1;
+            }
+            else{
+                high1 =  mid1-1;
+            }
         }
-        if(i==n){
-            return false;
-        }
+        if(low1 == n)  return false;
         int low=0 , high = m-1;
         while(low<=high){
             int mid = (low+high) >> 1;
