@@ -1,7 +1,7 @@
 class Solution {
 public:
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
-        int i=0;
+        int i=-1;
         int n = matrix.size();
         int m = matrix[0].size();
         int low1 = 0 , high1 = n-1;
@@ -18,7 +18,7 @@ public:
                 high1 =  mid1-1;
             }
         }
-        if(low1 == n)  return false;
+        if(i == -1)  return false;
         int low=0 , high = m-1;
         while(low<=high){
             int mid = (low+high) >> 1;
