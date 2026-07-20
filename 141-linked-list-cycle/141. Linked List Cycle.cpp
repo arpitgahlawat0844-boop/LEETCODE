@@ -9,13 +9,13 @@
 class Solution {
 public:
     bool hasCycle(ListNode *head) {
-        ListNode* temp = head;
-        unordered_map<ListNode*,int> mmp;
-        while(mmp.find(temp)== mmp.end() && temp!=nullptr){
-            mmp[temp]=1;
-            temp = temp->next;
+        ListNode* slow = head;
+        ListNode* fast = head;
+        while(fast!=nullptr && fast->next != nullptr){
+            slow = slow->next;
+            fast = fast->next->next;
+            if(slow == fast) return true;
         }
-        if(mmp.find(temp)!=mmp.end()) return true;
         return false;
     }
 };
