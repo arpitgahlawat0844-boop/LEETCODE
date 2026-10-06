@@ -1,14 +1,17 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        string y = to_string(x);
-        int left = 0 , right = y.length()-1;
-        while(left<right){
-            if(y[left]!=y[right]) return false;
-            left++;
-            right--;
+        string a = to_string(x);
+        int start=0,end=a.length()-1;
+        while(start<end){
+            if (a[start]!=a[end]){
+                
+                return false;
+            }
+            else{start++;end--;}
         }
-        return true;
+        
 
+      return true;  
     }
 };
