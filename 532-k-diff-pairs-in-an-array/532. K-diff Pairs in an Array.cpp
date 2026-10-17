@@ -1,36 +1,38 @@
 class Solution {
 public:
     int findPairs(vector<int>& nums, int k) {
-       int count=0;
-       int n = nums.size();
-       sort(nums.begin(),nums.end());
-       if (k == 0) {
-    for (int i = 1; i < n; i++) {
-        if (nums[i] == nums[i - 1]) {
-            count++;
-            while (i < n && nums[i] == nums[i - 1]) {
+        if (k < 0) return 0;
+
+        sort(nums.begin(), nums.end());
+
+        int n = nums.size();
+        int i = 0, j = 1;
+        int count = 0;
+
+        while (j < n) {
+            if (i == j) {
+                j++;
+                continue;
+            }
+
+            int diff = nums[j] - nums[i];
+
+            if (diff < k) {
+                j++;
+            }
+            else if (diff > k) {
                 i++;
             }
-        }
-    }
-    return count;
-}
-       
-       int i=1;
+            else {
+                count++;
+                int left = nums[i];
+                int right = nums[j];
 
-       while(i<n){
-        
-        if(nums[i]==nums[i-1]){ 
-            i++;
-            continue;
+                while (i < n && nums[i] == left) i++;
+                while (j < n && nums[j] == right) j++;
+            }
         }
-        for(int j=i;j<n;j++){
-            if(nums[j]==nums[j-1]) continue;
-            if(nums[j]==nums[i-1]+k)
-            count++;
-        }
-        i++;
-       }
-       return count;
+
+        return count;
     }
 };
