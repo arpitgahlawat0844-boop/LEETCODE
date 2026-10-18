@@ -6,6 +6,7 @@ public:
             int mid = (low + high)/2;
             if(target == nums[mid]){
                 return mid;
+                
             }
             else if(nums[low]<=nums[mid]){
                 if(nums[low]<=target && target<nums[mid]){
