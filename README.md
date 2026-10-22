@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0054-spiral-matrix) |
+| [0268-missing-number](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0704-binary-search) |
 ## Matrix
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 ## Prefix Sum
 |  |
@@ -28,5 +30,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0704-binary-search) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/arpitgahlawat0844-boop/LEETCODE/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
