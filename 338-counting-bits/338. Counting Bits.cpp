@@ -2,16 +2,10 @@ class Solution {
 public:
     vector<int> countBits(int n) {
         unsigned int nums = static_cast<unsigned int>(n);
-        vector<int> ans={0};
+        vector<int> ans(n+1,0);
         for(int i=1;i<=nums;i++){
-            int j=i;
-            int count = 0;
-            while(j!=0){
-               j = j & (j-1);
-               count++;
-            }
-            ans.push_back(count);
-        }
+            ans[i]=ans[i>>1] + (i&1);
+         }
         return ans;
     }
 };
