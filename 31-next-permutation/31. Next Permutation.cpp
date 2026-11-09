@@ -1,20 +1,25 @@
-
 class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
+        int indx;
         int n = nums.size();
-        int i = n - 2;
-        while (i >= 0 && nums[i] >= nums[i + 1]) {
-            i--;
-        }
-        if (i >= 0) {
-            int j = n - 1;
-
-            while (nums[j] <= nums[i]) {
-                j--;
+        for(int i=n-2;i>=0;i--){
+            if(nums[i]<nums[i+1]){
+                indx = i;
+                break;
             }
-            swap(nums[i], nums[j]);
         }
-        reverse(nums.begin() + i + 1, nums.end());
+        if (indx == -1){
+            reverse(nums.begin(),nums.end());
+            return;
+        }
+        for(int i=n-1;i>=indx;i--){
+            if(nums[i]>nums[indx]){
+                swap(nums[i],nums[indx]);
+                break;
+            }
+        }
+        reverse(nums.begin()+indx+1,nums.end());
+        
     }
 };
