@@ -2,32 +2,28 @@ class Solution {
 public:
 
     int maxProfit(vector<int>& prices) {
-        vector<vector<vector<int>>> dp(prices.size()+1,vector<vector<int>>(2,vector<int>(3,0)));
+        vector<vector<int>> after(2,vector<int>(3,0));
+        vector<vector<int>> curr(2,vector<int>(3,0));
+        
         int n = prices.size();
-        for(int i=0;i<2;i++){
-            for(int j=0;j<3;j++){
-                dp[n][i][j]=0;
-            }
-        }
-        for(int i=0;i<n-1;i++){
-            for(int j=0;j<2;j++){
-                dp[i][j][0]=0;
-            }
-        }
+    
+        
 
-        for(int i=n-1;i>=0;i--){
+         for(int i=n-1;i>=0;i--){
             for(int j=0;j<2;j++){
                 for(int k=1;k<3;k++){
                     if(j == 1){
-                 dp[i][j][k] = max(-prices[i] + dp[i+1][0][k] , dp[i+1][1][k]);}
+                 curr[j][k] = max(-prices[i] + after[0][k] , after[1][k]);}
     
                 else{
-                  dp[i][j][k] = max(prices[i] + dp[i+1][1][k-1] , dp[i+1][0][k]);}
+                  curr[j][k] = max(prices[i] + after[1][k-1] , after[0][k]);}
     
                     
                 }
             }
+            after = curr;
+            
         }
-        return dp[0][1][2];
+        return curr[1][2];
     }
 };
